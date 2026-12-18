@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+
+<npc name="a Demon Lord" script="data/npc/scripts/Demon Lord.lua" access="0" level="300" maglevel="130" exp="19000" speed="280">
+	<mana now="10000" max="10000"/>
+	<health now="19000" max="19000"/>
+	<look type="35" head="20" body="30" legs="40" feet="50" corpse="2131"/>
+	<attack type="magic" damage="800"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="1"/>
+	</loot>
+</npc>

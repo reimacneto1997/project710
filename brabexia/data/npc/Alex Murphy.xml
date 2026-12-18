@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<npc name="Alex Murphy" script="data/npc/scripts/AlexMurphy.lua" access="1">
+	<mana now="10000" max="10000"/>
+	<health now="4800" max="4800"/>
+	<look type="131" head="115" body="69" legs="69" feet="114" corpse="2276"/>
+	<attack type="magic" damage="10000"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="0"/>
+	</loot>
+       
+</npc>

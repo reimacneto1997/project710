@@ -1,0 +1,5 @@
+/brabexia/otserv
+/brabexia/source/*.o
+/brabexia/data/accounts/*.xml
+/brabexia/data/players/*.xml
+__pycache__/

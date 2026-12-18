@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<npc name="a Hero" script="data/npc/scripts/Hero.lua" access="0" level="180" maglevel="40" exp="6500">
+	<mana now="10000" max="10000"/>
+	<health now="11000" max="11000"/>
+	<look type="73" head="114" body="114" legs="114" feet="114" corpse="2276"/>
+	<attack type="melee" damage="320"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="1"/>
+	</loot>
+       
+</npc>

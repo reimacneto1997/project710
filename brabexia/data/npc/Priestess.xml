@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<npc name="a Priestess" script="data/npc/scripts/Priestess.lua" access="0" level="50" maglevel="77" exp="6700">
+	<mana now="10000" max="10000"/>
+	<health now="6300" max="6300"/>
+	<look type="58" head="20" body="30" legs="40" feet="50" corpse="2219"/>
+	<attack type="magic" damage="225"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="0"/>
+	</loot>
+       
+</npc>

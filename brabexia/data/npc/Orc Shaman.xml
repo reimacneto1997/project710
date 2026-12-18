@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<npc name="an Orc Shaman" script="data/npc/scripts/Orc Shaman.lua" access="0" level="55" maglevel="50" exp="3500" speed="140">
+	<mana now="10000" max="10000"/>
+	<health now="3500" max="3500"/>
+	<look type="6" head="20" body="30" legs="40" feet="50" corpse="2072"/>
+	<attack type="magic" damage="130"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="1"/>
+	</loot>
+       
+</npc>

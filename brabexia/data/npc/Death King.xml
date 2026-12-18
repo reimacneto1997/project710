@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<npc name="Death King" script="data/npc/scripts/DeathKing.lua" access="1" level="2000" maglevel="2000" exp="20000" speed="120">
+	<mana now="10000" max="10000"/>
+	<health now="25000" max="25000"/>
+	<look type="9" head="20" body="30" legs="40" feet="50" corpse="2276"/>
+	<attack type="melee" damage="10000"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="0"/>
+	</loot>
+       
+</npc>

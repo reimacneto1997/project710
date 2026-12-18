@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<npc name="a Giant Spider" script="data/npc/scripts/Giant Spider.lua" access="0" level="150" maglevel="10" exp="5800" speed="270">
+	<mana now="10000" max="10000"/>
+	<health now="13000" max="13000"/>
+	<look type="38" head="20" body="30" legs="40" feet="50" corpse="2070"/>
+	<attack type="melee" damage="320"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="1"/>
+	</loot>
+       
+</npc>

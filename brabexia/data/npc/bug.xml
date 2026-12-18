@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<npc name="a Bug" script="data/npc/scripts/bug.lua" access="0" level="5" maglevel="5" exp="10000" speed="240">
+	<mana now="10000" max="10000"/>
+	<health now="40000" max="40000"/>
+	<look type="45" head="20" body="30" legs="40" feet="50" corpse="2115"/>
+	<attack type="melee" damage="10"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="0"/>
+	</loot>
+       
+</npc>

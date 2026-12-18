@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+
+<npc name="a Gamemaster" script="data/npc/scripts/Gamemaster.lua" access="0" level="210" maglevel="75" exp="11000" speed="240">
+	<mana now="10000" max="10000"/>
+	<health now="17000" max="17000"/>
+	<look type="75" head="75" body="75" legs="75" feet="75" corpse="2276"/>
+	<attack type="melee" damage="500"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="1"/>
+	</loot>
+</npc>

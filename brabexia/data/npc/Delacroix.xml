@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<npc name="Delacroix" script="data/npc/scripts/Delacroix.lua" access="1">
+	<mana now="10000" max="10000"/>
+	<health now="4800" max="4800"/>
+	<look type="128" head="115" body="43" legs="43" feet="114" corpse="2276"/>
+	<attack type="magic" damage="190"/>
+	<loot>
+		<!-- perhaps this should also support item names-->
+		<!-- chance is from 0 to 1 -->
+		<!-- 0 is never; 1 is always -->
+		<lootitem id="1729" chance="0"/>
+	</loot>
+       
+</npc>
