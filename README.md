@@ -56,10 +56,10 @@ make -C brabexia WINDOWS=1
 ```
 
 It requires the MSYS2 UCRT64 toolchain, LuaJIT (the Lua 5.1-compatible
-runtime), libxml2, Boost headers, and `pkg-config`. The Windows x64 build is
-intended to be produced by CI; it has not been independently built or tested
-on this development machine. Do not confuse that PE32+ build with the
-original 32-bit executables.
+runtime), libxml2, Boost headers, and `pkg-config`. GitHub Actions has
+successfully compiled and packaged the Windows x64 source build. CI verifies
+compilation and packaging, not an interactive game session on a Windows
+desktop. Do not confuse that PE32+ build with the original 32-bit executables.
 
 ## Configuration and network access
 
