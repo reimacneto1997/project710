@@ -57,11 +57,17 @@ jobs:
             mingw-w64-ucrt-x86_64-pkgconf
             make
             zip
-      - name: Build and test account utility
+      - name: Build Windows x64 server
         run: |
           lua_pkg="$(pkg-config --list-all | awk '$1 == "luajit" || $1 == "lua5.1" || $1 == "lua51" { print $1; exit }')"
           test -n "$lua_pkg" || { echo "Lua 5.1-compatible pkg-config file is missing"; exit 1; }
           make -C brabexia WINDOWS=1 LUA_PKG="$lua_pkg"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test account utility
+        shell: pwsh
+        run: |
           python -m unittest discover -s tests -v
       - name: Package Windows x64 build and runtime
         run: |
