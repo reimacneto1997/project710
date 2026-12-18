@@ -55,6 +55,7 @@ jobs:
             mingw-w64-ucrt-x86_64-libxml2
             mingw-w64-ucrt-x86_64-boost
             mingw-w64-ucrt-x86_64-pkgconf
+            make
             zip
       - name: Build and test account utility
         run: |
