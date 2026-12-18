@@ -47,19 +47,19 @@ jobs:
       - uses: actions/checkout@v4
       - uses: msys2/setup-msys2@v2
         with:
-          msystem: MINGW64
+          msystem: UCRT64
           update: true
           install: >-
-            mingw-w64-x86_64-gcc
-            mingw-w64-x86_64-lua51
-            mingw-w64-x86_64-libxml2
-            mingw-w64-x86_64-boost
-            mingw-w64-x86_64-pkgconf
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-luajit
+            mingw-w64-ucrt-x86_64-libxml2
+            mingw-w64-ucrt-x86_64-boost
+            mingw-w64-ucrt-x86_64-pkgconf
             zip
       - name: Build and test account utility
         run: |
-          lua_pkg="$(pkg-config --list-all | awk '$1 == "lua5.1" || $1 == "lua51" { print $1; exit }')"
-          test -n "$lua_pkg" || { echo "Lua 5.1 pkg-config file is missing"; exit 1; }
+          lua_pkg="$(pkg-config --list-all | awk '$1 == "luajit" || $1 == "lua5.1" || $1 == "lua51" { print $1; exit }')"
+          test -n "$lua_pkg" || { echo "Lua 5.1-compatible pkg-config file is missing"; exit 1; }
           make -C brabexia WINDOWS=1 LUA_PKG="$lua_pkg"
           python -m unittest discover -s tests -v
       - name: Package Windows x64 build and runtime
@@ -89,7 +89,8 @@ jobs:
               "advapi32.dll", "bcrypt.dll", "comdlg32.dll", "gdi32.dll",
               "imm32.dll", "kernel32.dll", "msvcrt.dll", "ntdll.dll",
               "ole32.dll", "oleaut32.dll", "shell32.dll", "user32.dll",
-              "version.dll", "ws2_32.dll", "wsock32.dll",
+              "ucrtbase.dll", "ucrtbase_enclave.dll", "version.dll",
+              "ws2_32.dll", "wsock32.dll",
           }
           pending = [package / "otserv-source.exe"]
           copied = set()

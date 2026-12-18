@@ -55,10 +55,11 @@ The source also has a MinGW-w64 x64 target:
 make -C brabexia WINDOWS=1
 ```
 
-It requires MinGW-w64, Lua 5.1, libxml2, Boost headers, and `pkg-config`.
-The Windows x64 build is intended to be produced by CI; it has not been
-independently built or tested on this development machine. Do not confuse
-that planned PE32+ build with the original 32-bit executables.
+It requires the MSYS2 UCRT64 toolchain, LuaJIT (the Lua 5.1-compatible
+runtime), libxml2, Boost headers, and `pkg-config`. The Windows x64 build is
+intended to be produced by CI; it has not been independently built or tested
+on this development machine. Do not confuse that PE32+ build with the
+original 32-bit executables.
 
 ## Configuration and network access
 
