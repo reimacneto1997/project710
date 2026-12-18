@@ -60,7 +60,7 @@ bool NetworkMessage::ReadFromSocket(SOCKET socket)
 		int errnum;
 #if defined WIN32 || defined __WINDOWS__
 		errnum = ::WSAGetLastError();
-				if(errnum == EWOULDBLOCK) {
+				if(errnum == OTSYS_EWOULDBLOCK) {
 			m_MsgSize = 0;
 			return true;
 		}

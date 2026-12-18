@@ -24,9 +24,7 @@ Changes
 Credits
 *******
 
-http://www.brabexia.com/
-
-Marknight - mapmaker (marknight@brabexia.com)
-RicarDog - coder (ricardog@brabexia.com)
-Rocky - webmaster (rocky@brabexia.com)
-Tom - content creator (tom@brabexia.com)
+Marknight - mapmaker
+RicarDog - coder
+Rocky - webmaster
+Tom - content creator

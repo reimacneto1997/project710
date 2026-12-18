@@ -24,15 +24,15 @@ servername = "Brabexia (7.1)"
 
 -- ownername
 -- name of the owner of our server
-ownername = "Shooter"
+ownername = "Server Owner"
 
 -- owneremail
 -- email of the owner of our server
-owneremail = "pedroabdalla_77@hotmail.com"
+owneremail = ""
 
 -- url
 -- the url for more server info
-url = "NAO TEMOS SITE :'("
+url = ""
 
 -- location
 -- the location of the server
